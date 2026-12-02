@@ -29,6 +29,7 @@ This is part of an (expectedly) long journey to revisit the mathematics in scien
 | 13 | Vector product: $[v_1,v_2]=\begin{vmatrix}b_1&b_2\\c_1&c_2\end{vmatrix}i+\begin{vmatrix}c_1&c_2\\a_1&a_2\end{vmatrix}j+\begin{vmatrix}a_1&a_2\\b_1&b_2\end{vmatrix}k$ | The printed formula is correct for a vector with coordinates $(a,b,c)$: the same determinant expression appears in Wilson, *Vector Analysis* (1901), article 35, which is in the public domain. But Arnold defines $v = b\,i + c\,j + d\,k$, so his coordinates are $(b,c,d)$, and in his notation the formula should read $[v_1,v_2]=\begin{vmatrix}c_1&c_2\\d_1&d_2\end{vmatrix}i+\begin{vmatrix}d_1&d_2\\b_1&b_2\end{vmatrix}j+\begin{vmatrix}b_1&b_2\\c_1&c_2\end{vmatrix}k$. This is an inconsistency of notation, not an error in the identity itself. |
 | 14 | "Fig. 9. The unit vector of the rotation axis and its direction cosines" | The number duplicates Fig. 9 on p. 19. It should be Fig. 8: Figs. 1–7 are already used, and p. 18 refers to Fig. 9 for the projective plane. |
 | 18 | $w z^{-1} = w\bar{z} = \overline{zw}$ | A minus sign is missing: for a purely imaginary $w$, $w\bar{z} = -\overline{zw}$ holds (since $\bar{w} = -w$). Counterexample: $z = 1,\ w = i$ gives $w\bar{z} = i$, while $\overline{zw} = -i$. |
+| 21 | "Embedding $\mathbb{R}P^3$ into the complex projective plane $\mathbb{C}P^2$" | The intended object is the real projective plane $\mathbb{R}P^2$ (the tetrahedron, 4 points, see the preceding paragraph). Should be $\mathbb{R}P^2$. Confirmed by Gleb Smirnov, Australian National University, gleb.smirnov@anu.edu.au. |
 | 35 | "$S^3 \subset \mathbb{C}^3 \setminus 0$" for the Hopf fibration $S^3 \to S^2$ ($\mathbb{C}P^1$) | Should be $\mathbb{C}^2 \setminus 0$. The sphere $S^3$ lies in $\mathbb{C}^2$; in $\mathbb{C}^3$ the sphere would be $S^5$. Confirmed by Sergei Tabachnikov, Pennsylvania State University, sot2@psu.edu; S. Fomin, sergei.vadimovich.fomin@gmail.com; Valentin Ovsienko, University of Reims Champagne-Ardenne, valentin.ovsienko@univ-reims.fr. |
 | 38 | "Its semi-axes have lengths $2A = r^2 - r^{-2}$" | The next formula, $(2A)^2 - (2B)^2 = \left[(r^2+r^{-2})^2 - (r^2-r^{-2})^2\right] = 4$, uses $2A = r^2 + r^{-2}$. It should be $2A = r^2 + r^{-2}$. |
 
@@ -42,9 +43,7 @@ This is part of an (expectedly) long journey to revisit the mathematics in scien
 
 ## C. Requires re-verification
 
-| Page | As printed | What it should be, and why |
-|---|---|---|
-| 21 | "Embedding $\mathbb{R}P^3$ into the complex projective plane $\mathbb{C}P^2$" | The intended object is the real projective plane $\mathbb{R}P^2$ (the tetrahedron, 4 points, see the preceding paragraph). Should be $\mathbb{R}P^2$. |
+No items at present.
 
 ## D. Checked, no issues found
 
