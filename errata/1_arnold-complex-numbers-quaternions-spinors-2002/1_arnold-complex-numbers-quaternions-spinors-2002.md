@@ -43,7 +43,7 @@ This is part of an (expectedly) long journey to revisit the mathematics in scien
 
 | Page | As printed | What it should be, and why |
 |---|---|---|
-| 35 | "$S^3 \subset \mathbb{C}^3 \setminus 0$" for the Hopf fibration $S^3 \to S^2$ ($\mathbb{C}P^1$) | Should be $\mathbb{C}^2 \setminus 0$. The sphere $S^3$ lies in $\mathbb{C}^2$; in $\mathbb{C}^3$ the sphere would be $S^5$. |
+| 35 | "$S^3 \subset \mathbb{C}^3 \setminus 0$" for the Hopf fibration $S^3 \to S^2$ ($\mathbb{C}P^1$) | Should be $\mathbb{C}^2 \setminus 0$. The sphere $S^3$ lies in $\mathbb{C}^2$; in $\mathbb{C}^3$ the sphere would be $S^5$. Confirmed by Sergei Tabachnikov (sot2@psu.edu) in an email of 27 Nov 2026: "S^3 should be the unit sphere in C^2 (not C^3) - this is a typo". |
 | 21 | "Embedding $\mathbb{R}P^3$ into the complex projective plane $\mathbb{C}P^2$" | The intended object is the real projective plane $\mathbb{R}P^2$ (the tetrahedron, 4 points, see the preceding paragraph). Should be $\mathbb{R}P^2$. |
 
 ## D. Checked, no issues found
