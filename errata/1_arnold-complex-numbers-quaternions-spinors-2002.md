@@ -33,7 +33,7 @@ This is part of an (expectedly) long journey to revisit the mathematics in scien
 | 35 | "$S^3 \subset \mathbb{C}^3 \setminus 0$" for the Hopf fibration $S^3 \to S^2$ ($\mathbb{C}P^1$) | Should be $\mathbb{C}^2 \setminus 0$. The sphere $S^3$ lies in $\mathbb{C}^2$; in $\mathbb{C}^3$ the sphere would be $S^5$. Confirmed by Sergei Tabachnikov, Pennsylvania State University, sot2@psu.edu; S. Fomin, sergei.vadimovich.fomin@gmail.com; Valentin Ovsienko, University of Reims Champagne-Ardenne, valentin.ovsienko@univ-reims.fr. |
 | 38 | "Its semi-axes have lengths $2A = r^2 - r^{-2}$" | The next formula, $(2A)^2 - (2B)^2 = \left[(r^2+r^{-2})^2 - (r^2-r^{-2})^2\right] = 4$, uses $2A = r^2 + r^{-2}$. It should be $2A = r^2 + r^{-2}$. |
 
-## B. Probable errors (to be checked against the printed edition)
+## B. Probable errors/typos
 
 | Page | As printed | Comment |
 |---|---|---|
@@ -41,11 +41,7 @@ This is part of an (expectedly) long journey to revisit the mathematics in scien
 | 22 | "Funkts. Analiz i ego prilozh., vol. $85$, no. $1$ ($2001$)" | The reference on p. $34$ (vol. $6$, $1972$) puts the 2001 volume at $35$. Probably vol. $35$. |
 | 33 | "In physics, the values $a_n$ are called 'levels'" | By the definition on p. 33 the index is $m = 1, \ldots, n$. Should be $a_m$. |
 
-## C. Requires re-verification
-
-No items at present.
-
-## D. Checked, no issues found
+## C. Checked, no issues found
 
 - The identity $|zw| = |z||w|$, and the area of a parallelogram via a determinant (pp. 6–8).
 - Trigonometric formulas for multiplying complex numbers (p. 9).
